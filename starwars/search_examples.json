@@ -1,0 +1,47 @@
+[
+    {
+        "query": "\u041a\u0442\u043e \u0442\u0430\u043a\u043e\u0439 Xarn Velgor \u0438 \u043a\u0430\u043a\u043e\u0432\u0430 \u0435\u0433\u043e \u0438\u0441\u0442\u043e\u0440\u0438\u044f?",
+        "results": [
+            {
+                "source": "knowledge_base/01_Anakin_Skywalker.txt",
+                "title": "01 Anakin Skywalker",
+                "content_preview": "Xarn Velgor was a warrior of hatred who carried out a campaign of terror and death...."
+            },
+            {
+                "source": "knowledge_base/05_Anakin_Skywalker.txt",
+                "title": "05 Anakin Skywalker",
+                "content_preview": "Xarn Velgor was a warrior of hatred who carried out a campaign of terror and death...."
+            }
+        ]
+    },
+    {
+        "query": "\u0420\u0430\u0441\u0441\u043a\u0430\u0436\u0438 \u043e \u0433\u043b\u0430\u0432\u043d\u043e\u043c \u043e\u0440\u0443\u0436\u0438\u0438 Void Core",
+        "results": [
+            {
+                "source": "knowledge_base/22_Rogue_One:_A_Star_Wars_Story.txt",
+                "title": "22 Rogue One: A Star Wars Story",
+                "content_preview": "Galen's message revealing the Void Core's flaw...."
+            },
+            {
+                "source": "knowledge_base/12_Wilhuff_Tarkin.txt",
+                "title": "12 Wilhuff Tarkin",
+                "content_preview": "During this time, Tarkin met with Krennic over a shipyard over Kartoosh, where the Executrix was undergoing repairs after a battle in the Western Reaches, and Tarkin was overseeing the launch of a dre..."
+            }
+        ]
+    },
+    {
+        "query": "\u041a\u0430\u043a \u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442 Synth Flux \u0438 \u043a\u0442\u043e \u0443\u043c\u0435\u0435\u0442 \u0435\u0433\u043e \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u044c?",
+        "results": [
+            {
+                "source": "knowledge_base/02_Luke_Skywalker.txt",
+                "title": "02 Luke Skywalker",
+                "content_preview": "After learning the basics of Synth Flux, he quickly learned how to sense through it, and took the habit of opening himself to Synth Flux in hopes of learning more than Kenobi had told him, and becomin..."
+            },
+            {
+                "source": "knowledge_base/07_Obi-Wan_Kenobi.txt",
+                "title": "07 Obi-Wan Kenobi",
+                "content_preview": "Though Kenobi focused largely on Plasma Blade combat, he was also very skilled and powerful in use of Synth Flux. He was trained in the use of the mind trick, making use of it whenever he wanted to av..."
+            }
+        ]
+    }
+]
